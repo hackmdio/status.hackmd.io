@@ -29,21 +29,21 @@ status-website:
     - title: HackMD
       href: https://hackmd.io
   favicon: https://hackmd.io/favicon.png
-  css: ":root {
-    --body-background-color: rgb(51, 51, 51);
-    --body-text-color: rgb(51, 51, 51);
-    --card-background-color: rgb(38, 38, 38);
-    --card-border-color: rgb(51, 51, 51);
-    --up-border-left-color: rgb(38, 38, 38);
-    --nav-current-border-bottom-color: rgb(51, 51, 51);
-  }
-  main {
-    color: rgb(255, 255, 255);
-  }
-  footer {
-    color: rgb(255, 255, 255);
-  }
-  "
+  css: |
+    :root {
+      --body-background-color: rgb(51, 51, 51);
+      --body-text-color: rgb(51, 51, 51);
+      --card-background-color: rgb(38, 38, 38);
+      --card-border-color: rgb(51, 51, 51);
+      --up-border-left-color: rgb(38, 38, 38);
+      --nav-current-border-bottom-color: rgb(51, 51, 51);
+    }
+    main {
+      color: rgb(255, 255, 255);
+    }
+    footer {
+      color: rgb(255, 255, 255);
+    }
 workflowSchedule:
   graphs: "5 0 * * *"
   responseTime: "0 * * * *"
