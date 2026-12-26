@@ -4,21 +4,22 @@
     "url": "https://hackmd.io",
     "icon": "https://hackmd.io/favicon.png",
     "slug": "hack-md",
-    "status": "up",
+    "status": "down",
     "uptime": "99.81%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 995,
-    "timeDay": 1214,
-    "timeWeek": 1170,
-    "timeMonth": 1146,
+    "timeDay": 1183,
+    "timeWeek": 1166,
+    "timeMonth": 1145,
     "timeYear": 996,
     "dailyMinutesDown": {
       "2026-07-16": 27,
       "2026-07-15": 42,
-      "2026-10-15": 25
+      "2026-10-15": 25,
+      "2026-12-26": 1
     }
   },
   {
@@ -26,14 +27,14 @@
     "url": "https://hackmd.io/realtime-reg/statusAll",
     "icon": "https://hackmd.io/favicon.png",
     "slug": "hack-md-realtime",
-    "status": "up",
+    "status": "down",
     "uptime": "99.82%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.98%",
     "time": 370,
-    "timeDay": 539,
+    "timeDay": 535,
     "timeWeek": 515,
     "timeMonth": 515,
     "timeYear": 374,
@@ -41,7 +42,8 @@
       "2026-04-16": 2,
       "2026-04-15": 72,
       "2026-10-28": 6,
-      "2026-12-18": 6
+      "2026-12-18": 6,
+      "2026-12-26": 1
     }
   },
   {
@@ -49,15 +51,15 @@
     "url": "https://api.hackmd.io/health",
     "icon": "https://hackmd.io/favicon.png",
     "slug": "hack-md-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.81%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 1476,
-    "timeDay": 865,
-    "timeWeek": 801,
+    "timeDay": 848,
+    "timeWeek": 799,
     "timeMonth": 821,
     "timeYear": 1459,
     "dailyMinutesDown": {
@@ -65,7 +67,8 @@
       "2026-04-16": 2,
       "2026-06-10": 45,
       "2026-06-15": 38,
-      "2026-07-25": 2
+      "2026-07-25": 2,
+      "2026-12-26": 1
     }
   }
 ]
