@@ -1,7 +1,7 @@
 url: https://api.hackmd.io/health
-status: down
-code: 503
-responseTime: 859
-lastUpdated: 2026-12-26T23:03:59.340Z
+status: up
+code: 200
+responseTime: 1116
+lastUpdated: 2026-12-26T23:34:07.501Z
 startTime: 2022-02-14T04:35:54.000Z
 generator: Upptime <https://github.com/upptime/upptime>
